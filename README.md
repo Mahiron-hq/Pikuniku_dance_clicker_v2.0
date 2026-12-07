@@ -11,13 +11,13 @@
 
 <p align="center">
 <a href="https://github.com/Mahiron-hq/Pikuniku_dance_clicker_v2.0/releases"><img src="https://img.shields.io/github/v/release/Mahiron-hq/Pikuniku_dance_clicker_v2.0?style=flat-square" alt="Release"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green?style=flat-square" alt="License"></a>
-<a href="#installation"><img src="https://img.shields.io/badge/platform-Windows%20x86%20%7C%20x64-555?style=flat-square" alt="Platform"></a>
-<a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/.NET-8.0-purple?style=flat-square" alt=".NET"></a>
+<a href="LICENSE"><img src="assets/badges/license.svg" alt="License"></a>
+<a href="#installation"><img src="assets/badges/platform.svg" alt="Platform"></a>
+<a href="https://dotnet.microsoft.com/"><img src="assets/badges/net.svg" alt=".NET"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Mahiron-hq/Pikuniku_dance_clicker_v2.0/releases"><img src="https://img.shields.io/badge/Download-latest-blue?style=for-the-badge" alt="Download"></a>
+<a href="https://github.com/Mahiron-hq/Pikuniku_dance_clicker_v2.0/releases"><img src="assets/badges/download.svg" alt="Download"></a>
 </p>
 
 <p align="center">
